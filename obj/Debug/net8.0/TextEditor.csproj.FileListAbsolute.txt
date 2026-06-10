@@ -1,0 +1,14 @@
+/Users/felipedias/Documents/balta.io/TextEditor/bin/Debug/net8.0/TextEditor
+/Users/felipedias/Documents/balta.io/TextEditor/bin/Debug/net8.0/TextEditor.deps.json
+/Users/felipedias/Documents/balta.io/TextEditor/bin/Debug/net8.0/TextEditor.runtimeconfig.json
+/Users/felipedias/Documents/balta.io/TextEditor/bin/Debug/net8.0/TextEditor.dll
+/Users/felipedias/Documents/balta.io/TextEditor/bin/Debug/net8.0/TextEditor.pdb
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.GeneratedMSBuildEditorConfig.editorconfig
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.AssemblyInfoInputs.cache
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.AssemblyInfo.cs
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.csproj.CoreCompileInputs.cache
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.dll
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/refint/TextEditor.dll
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.pdb
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/TextEditor.genruntimeconfig.cache
+/Users/felipedias/Documents/balta.io/TextEditor/obj/Debug/net8.0/ref/TextEditor.dll
